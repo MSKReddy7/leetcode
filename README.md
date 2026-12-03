@@ -163,6 +163,7 @@
 | [0709-to-lower-case](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0771-jewels-and-stones/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0821-shortest-distance-to-a-character/) | Easy |
+| [0844-backspace-string-compare](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0856-score-of-parentheses/) | Medium |
 | [0917-reverse-only-letters](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0917-reverse-only-letters/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -270,6 +271,7 @@
 | ------- | ------- |
 | [0067-add-binary](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0067-add-binary/) | Easy |
 | [0832-flipping-an-image](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0832-flipping-an-image/) | Easy |
+| [0844-backspace-string-compare](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0844-backspace-string-compare/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0946-validate-stack-sequences/) | Medium |
 | [1389-create-target-array-in-the-given-order](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1389-create-target-array-in-the-given-order/) | Easy |
 | [1518-water-bottles](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1518-water-bottles/) | Easy |
@@ -637,6 +639,7 @@
 | [0541-reverse-string-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0541-reverse-string-ii/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0821-shortest-distance-to-a-character/) | Easy |
 | [0832-flipping-an-image](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0832-flipping-an-image/) | Easy |
+| [0844-backspace-string-compare](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0844-backspace-string-compare/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0905-sort-array-by-parity/) | Easy |
 | [0917-reverse-only-letters](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0917-reverse-only-letters/) | Easy |
 | [0925-long-pressed-name](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0925-long-pressed-name/) | Easy |
@@ -871,6 +874,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0145-binary-tree-postorder-traversal/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
+| [0844-backspace-string-compare](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0946-validate-stack-sequences/) | Medium |
