@@ -1,9 +1,7 @@
 class Solution {
 public:
     bool isCons(char a, char b) {
-        if((a=='a' && b=='z') || (a=='z' && b=='a'))
-            return true;
-        return abs(a-b) == 1;
+        return (a=='a' && b=='z') || (a=='z' && b=='a') || abs(a-b) == 1;
     }
     string resultingString(string s) {
         string res{};
