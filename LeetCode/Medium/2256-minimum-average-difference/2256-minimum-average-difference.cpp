@@ -13,20 +13,12 @@ public:
         for(int i=n-2; i>=0; i--)
             suffix[i] = suffix[i+1] + nums[i];
 
-        // for(auto i: prefix)
-        //     cout << i << ' ';
-        // cout << endl;
-        // for(auto i: suffix)
-        //     cout << i << ' ';
-
         int idx = 0;
         int minAvgDiff = INT_MAX;
 
         for(int i=0; i<n; i++){
             int avgDiff = abs(prefix[i]/(i+1) - (i<n-1 ? suffix[i+1]/(n-i-1) : 0));
-            if(avgDiff <= minAvgDiff){
-                if(avgDiff == minAvgDiff)
-                    continue;
+            if(avgDiff < minAvgDiff){
                 minAvgDiff = avgDiff;
                 idx = i;
             }
