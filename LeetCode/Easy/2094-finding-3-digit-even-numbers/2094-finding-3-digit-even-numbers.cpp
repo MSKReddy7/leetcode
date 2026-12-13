@@ -1,21 +1,23 @@
 class Solution {
 public:
     vector<int> findEvenNumbers(vector<int>& digits) {
-        map<int,int> mp,temp;
+        vector<int> mp(10, 0);
         for(auto d: digits) mp[d]++;
 
         digits.resize(0);
-        for(int i=100; i<=998; i+=2){
-            temp.clear();
-            temp[i%10]++;
-            temp[i/10%10]++;
-            temp[i/100]++;
-            for(auto &[k,v]: temp){
-                if(!mp.contains(k) || mp[k] < v)
-                    goto end;
+        for(int i=1; i<=9; i++) {
+            if(!mp[i]) continue;
+            mp[i]--;
+            for(int j=0; j<=9; j++) {
+                if(!mp[j]) continue;
+                mp[j]--;
+                for(int k=0; k<=8; k+=2) {
+                    if(!mp[k]) continue;
+                    digits.push_back(i*100 + j*10 + k);
+                }
+                mp[j]++;
             }
-            digits.push_back(i);
-            end:
+            mp[i]++;
         }
         return digits;
     }
