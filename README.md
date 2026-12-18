@@ -830,6 +830,7 @@
 | [0148-sort-list](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0148-sort-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
+| [0707-design-linked-list](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0707-design-linked-list/) | Medium |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
@@ -967,6 +968,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0707-design-linked-list](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0707-design-linked-list/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
