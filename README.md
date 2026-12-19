@@ -723,6 +723,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0374-guess-number-higher-or-lower/) | Easy |
 | [0441-arranging-coins](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0441-arranging-coins/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0633-sum-of-square-numbers/) | Medium |
 | [0704-binary-search](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0704-binary-search/) | Easy |
@@ -822,6 +823,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0374-guess-number-higher-or-lower/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
