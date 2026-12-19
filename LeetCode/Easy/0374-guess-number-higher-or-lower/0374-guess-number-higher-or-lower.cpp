@@ -14,9 +14,10 @@ public:
         int high = INT_MAX;
         while(low<=high){
             int mid = low+(high-low)/2;
-            if(!guess(mid))
+            int g = guess(mid);
+            if(!g)
                 return mid;
-            else if(guess(mid) > 0)
+            else if(g > 0)
                 low = mid+1;
             else
                 high = mid-1;
