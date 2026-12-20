@@ -1,10 +1,10 @@
 class Solution {
 public:
-    int vowelStrings(vector<string>& words, int l, int r) {
-        set<char> st = {'a', 'e', 'i', 'o', 'u'};
+    int vowelStrings(vector<string>& w, int l, int r) {
+        string v = "aeiou";
         int cnt{};
-        for(; l <= r; l++)
-            cnt += st.contains(words[l].front()) && st.contains(words[l].back());
+        for(; l<=r; l++)
+            cnt += (v.find(w[l].front()) != string::npos) && (v.find(w[l].back()) != string::npos);
         return cnt;
     }
 };
