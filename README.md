@@ -75,6 +75,7 @@
 | [0231-power-of-two](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0263-ugly-number/) | Easy |
 | [0292-nim-game](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0342-power-of-four](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0441-arranging-coins](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0441-arranging-coins/) | Easy |
@@ -789,6 +790,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 | [3674-minimum-operations-to-equalize-array](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3674-minimum-operations-to-equalize-array/) | Easy |
 ## Nim Game
