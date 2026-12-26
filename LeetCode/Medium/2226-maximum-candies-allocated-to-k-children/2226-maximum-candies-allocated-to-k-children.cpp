@@ -3,7 +3,10 @@ class Solution {
 public:
     bool predict(vector<int>& can, ll mid, ll k){
         ll cnt{};
-        for(auto &i: can) cnt += i/mid;
+        for(auto &i: can){
+            cnt += i/mid;
+            if(cnt >= k) return true;
+        } 
         return cnt >= k;
     }
     int maximumCandies(vector<int>& can, long long k) {
