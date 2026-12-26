@@ -10,7 +10,7 @@ public:
         ll low = 1;
         ll high = accumulate(can.begin(),can.end(),0LL);
         if(high < k) return 0;
-        // high/=k;
+        high/=k;
         ll ans{};
         while(low <= high){
             ll mid = low + ((high-low)>>1);
