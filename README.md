@@ -218,6 +218,7 @@
 | [3120-count-the-number-of-special-characters-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3216-lexicographically-smallest-string-after-a-swap/) | Easy |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
+| [3330-find-the-original-typed-string-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3330-find-the-original-typed-string-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/MSKReddy7/daily-leetcode/tree/main/LeetCode/Medium/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3541-find-most-frequent-vowel-and-consonant/) | Easy |
