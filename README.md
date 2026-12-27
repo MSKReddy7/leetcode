@@ -146,6 +146,7 @@
 | [3783-mirror-distance-of-an-integer](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3783-mirror-distance-of-an-integer/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3871-count-commas-in-range-ii/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3895-count-digit-appearances/) | Medium |
 | [3945-digit-frequency-score](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3945-digit-frequency-score/) | Easy |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
@@ -227,6 +228,7 @@
 | [3794-reverse-string-prefix](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3794-reverse-string-prefix/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/4036-lexicographically-largest-string-after-pair-transformations/) | Medium |
@@ -316,6 +318,7 @@
 | [3701-compute-alternating-sum](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3701-compute-alternating-sum/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
