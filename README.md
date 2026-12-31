@@ -361,6 +361,7 @@
 | [0287-find-the-duplicate-number](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0287-find-the-duplicate-number/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0406-queue-reconstruction-by-height](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0406-queue-reconstruction-by-height/) | Medium |
 | [0414-third-maximum-number](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0414-third-maximum-number/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -497,6 +498,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0389-find-the-difference/) | Easy |
+| [0406-queue-reconstruction-by-height](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0406-queue-reconstruction-by-height/) | Medium |
 | [0414-third-maximum-number](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0414-third-maximum-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -1036,4 +1038,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0406-queue-reconstruction-by-height/) | Medium |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0406-queue-reconstruction-by-height/) | Medium |
 <!---LeetCode Topics End-->
