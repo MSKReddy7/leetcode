@@ -245,6 +245,7 @@
 | ------- | ------- |
 | [0605-can-place-flowers](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1323-maximum-69-number](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1323-maximum-69-number/) | Easy |
 | [1927-sum-game](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/1927-sum-game/) | Medium |
@@ -387,6 +388,7 @@
 | [0946-validate-stack-sequences](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/0946-validate-stack-sequences/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0989-add-to-array-form-of-integer/) | Easy |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1018-binary-prefix-divisible-by-5](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1018-binary-prefix-divisible-by-5/) | Easy |
 | [1051-height-checker](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1051-height-checker/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1200-minimum-absolute-difference/) | Easy |
@@ -514,6 +516,7 @@
 | [0905-sort-array-by-parity](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0905-sort-array-by-parity/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/0977-squares-of-a-sorted-array/) | Easy |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1051-height-checker](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1051-height-checker/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1200-minimum-absolute-difference/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1331-rank-transform-of-an-array/) | Easy |
