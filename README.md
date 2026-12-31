@@ -64,6 +64,7 @@
 | [3842-toggle-light-bulbs](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3866-first-unique-even-element](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3866-first-unique-even-element/) | Easy |
 | [3945-digit-frequency-score](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3945-digit-frequency-score/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -481,6 +482,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 | [3996-even-number-of-knight-moves](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3996-even-number-of-knight-moves/) | Easy |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/4036-lexicographically-largest-string-after-pair-transformations/) | Medium |
@@ -622,6 +624,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3483-unique-3-digit-even-numbers/) | Easy |
 | [3827-count-monobit-integers](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3827-count-monobit-integers/) | Easy |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3954-sum-of-compatible-numbers-in-range-i/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -752,6 +755,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Polygons
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -903,6 +907,7 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/MSKReddy7/leetcode/tree/main/LeetCode/Medium/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
