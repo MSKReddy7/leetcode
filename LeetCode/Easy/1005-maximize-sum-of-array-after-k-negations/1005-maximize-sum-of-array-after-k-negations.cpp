@@ -7,15 +7,7 @@ public:
             nums[i] *= -1;
             k--;
         }
-        if(k&1){
-            int mn = *min_element(nums.begin(), nums.end());
-            for(int i=0; i<n; i++){
-                if(nums[i] == mn){
-                    nums[i] *= -1;
-                    break;
-                }
-            }
-        }
+        if(k&1) *min_element(nums.begin(), nums.end()) *= -1;
         return accumulate(nums.begin(),nums.end(),0);
     }
 };
