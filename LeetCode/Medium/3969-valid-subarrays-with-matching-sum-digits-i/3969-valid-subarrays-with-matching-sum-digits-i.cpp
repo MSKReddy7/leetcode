@@ -1,5 +1,9 @@
 class Solution {
 public:
+    int getFirst(long long x) {
+        while (x >= 10) x /= 10;
+        return x;
+    }
     int countValidSubarrays(vector<int>& nums, int x) {
         int n = nums.size();
         int cnt{};
@@ -7,8 +11,7 @@ public:
             long long sum{};
             for(int j=i; j<n; j++){
                 sum += nums[j];
-                if(sum%10 != x) continue;
-                cnt += (sum%10 == x) && (sum/(long long)pow(10, (int)log10(sum)) == x);
+                cnt += (sum%10 == x) && (getFirst(sum) == x);
             }
         }
         return cnt;
